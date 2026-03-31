@@ -1,1 +1,1 @@
-web: gunicorn CodeBox.wsgi
+web: gunicorn CodeBox.wsgi:application --bind 0.0.0.0:$PORT
